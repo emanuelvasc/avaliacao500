@@ -1,0 +1,21 @@
+.localizacao {
+  width: 100%;
+  padding: 60px 20px;
+  background-color: #fff673bb; 
+  text-align: center;
+}
+
+.mapa {
+  max-width: 1000px;
+  margin: 30px auto 0;
+  background-color: #fce411; 
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+}
+

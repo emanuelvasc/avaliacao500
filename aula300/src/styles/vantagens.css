@@ -1,0 +1,20 @@
+.vantagens .card {
+  background-color: #ffffff;
+  width: 220px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.vantagens .card span {
+  font-size: 40px;
+}
+
+.vantagens .card h3 {
+  color: #ffe70c;
+  margin: 15px 0 10px;
+}
+
+.vantagens .card p {
+  font-size: 14px;
+}

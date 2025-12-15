@@ -1,0 +1,72 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+
+.header {
+background: #2e7d32;
+color: #fff;
+padding: 15px 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+.header nav a {
+color: #fff;
+margin-left: 15px;
+text-decoration: none;
+}
+
+
+.hero {
+background: #eaf5ea;
+text-align: center;
+padding: 60px 20px;
+}
+
+
+.hero button {
+background: #ffd621;
+color: #fff;
+border: none;
+padding: 12px 25px;
+border-radius: 20px;
+}
+
+
+.vantagens,
+.cardapio,
+.sobre,
+.localizacao {
+padding: 60px 20px;
+text-align: center;
+}
+
+
+.cards {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+
+.card,
+.prato {
+background: #fff;
+border-radius: 10px;
+padding: 20px;
+width: 220px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.prato-topo {
+background: #fff56c;
+padding: 10px;
+border-radius: 8px 8px 0 0;
+margin: -20px -20px 10px -20px;
+}

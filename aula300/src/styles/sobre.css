@@ -1,0 +1,15 @@
+.sobre p {
+  max-width: 700px;
+  margin: 10px auto;
+  font-size: 15px;
+}
+
+.valores {
+  margin-top: 25px;
+}
+
+.valores span {
+  margin: 0 10px;
+  font-weight: bold;
+  color: #ebdc10;
+}
