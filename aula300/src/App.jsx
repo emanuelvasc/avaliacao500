@@ -5,7 +5,7 @@ import Vantagens from './components/Vantagens'
 import Cardapio from './components/Cardapio'
 import Sobre from './components/Sobre'
 import Localizacao from './components/Localizacao'
-
+import Contato from './components/Contato'
 
 function App() {
   return (
@@ -16,6 +16,7 @@ function App() {
       <Cardapio />
       <Sobre />
       <Localizacao />
+      <Contato />
     </>
   )
 }
